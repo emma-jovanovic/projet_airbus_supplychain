@@ -51,7 +51,7 @@ Règles de la table : la réception ne peut pas précéder la commande (receipt_
 
 Règles de la table : une seule ligne par site, pièce et semaine (UNIQUE sur site_id, part_id, date). Une semaine est rangée dans le mois de sa date (le lundi).
 
-## Table `gscpi_mensuel` : une ligne par mois (une ligne par mois depuis janvier 1998, 346 lignes)
+## Table `gscpi_mensuel` : une ligne par mois (346 lignes)
 
 | Colonne | Type | Règles | Signification | Source |
 | --- | --- | --- | --- | --- |
