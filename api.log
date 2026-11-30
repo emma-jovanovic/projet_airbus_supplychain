@@ -1,0 +1,17 @@
+INFO:     Started server process [18108]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60507 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60508 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49680 - "GET /pieces HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49683 - "GET /pieces/P00001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49684 - "GET /pieces/P99999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49685 - "GET /commandes?debut=2022-01-01&fin=2022-01-31&limite=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /commandes?debut=pas-une-date HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:49691 - "GET /kpi/retards-par-criticite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49692 - "GET /pieces HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:49694 - "GET /commandes?limite=0 HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:49695 - "GET /commandes?debut=2022-13-45 HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:49696 - "GET /pieces/%27%3B%20DROP%20TABLE%20pieces%3B%20-- HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49697 - "GET /inconnue HTTP/1.1" 404 Not Found

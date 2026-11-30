@@ -1,0 +1,38 @@
+2026-11-26 11:36:15 INFO Début du chargement de la base
+2026-11-26 11:36:16 INFO Base airbus_supplychain créée : 8 instructions SQL exécutées
+2026-11-26 11:36:16 INFO pieces : 300 lignes envoyées
+2026-11-26 11:36:20 INFO commandes : 29666 lignes envoyées
+2026-11-26 11:36:46 INFO historique_hebdo : 280800 lignes envoyées
+2026-11-26 11:36:47 INFO gscpi_mensuel : 346 lignes envoyées
+2026-11-26 11:36:47 INFO taux_change_mensuel : 36 lignes envoyées
+2026-11-26 11:36:47 INFO Contrôle OK : volume : pieces
+2026-11-26 11:36:47 INFO Contrôle OK : volume : commandes
+2026-11-26 11:36:47 INFO Contrôle OK : volume : historique_hebdo
+2026-11-26 11:36:47 INFO Contrôle OK : volume : gscpi_mensuel
+2026-11-26 11:36:47 INFO Contrôle OK : volume : taux_change_mensuel
+2026-11-26 11:36:47 INFO Contrôle OK : intégrité : aucune commande sans pièce
+2026-11-26 11:36:47 INFO Contrôle OK : intégrité : aucun historique sans pièce
+2026-11-26 11:36:47 INFO Contrôle OK : cohérence : même total de quantités commandées
+2026-11-26 11:36:47 INFO Contrôle OK : cohérence : même total de pièces en attente
+2026-11-26 11:36:47 INFO Contrôle OK : cohérence : mêmes dates de commande (première date)
+2026-11-26 11:36:47 INFO Contrôle OK : croisement : un seul taux par mois, 36 mois
+2026-11-26 11:36:47 INFO Fin : la base airbus_supplychain est prête
+2026-11-30 09:47:54 INFO Début du chargement de la base
+2026-11-30 09:47:55 INFO Base airbus_supplychain créée : 8 instructions SQL exécutées
+2026-11-30 09:47:55 INFO pieces : 300 lignes envoyées
+2026-11-30 09:47:58 INFO commandes : 29666 lignes envoyées
+2026-11-30 09:48:24 INFO historique_hebdo : 280800 lignes envoyées
+2026-11-30 09:48:24 INFO gscpi_mensuel : 346 lignes envoyées
+2026-11-30 09:48:24 INFO taux_change_mensuel : 36 lignes envoyées
+2026-11-30 09:48:25 INFO Contrôle OK : volume : pieces
+2026-11-30 09:48:25 INFO Contrôle OK : volume : commandes
+2026-11-30 09:48:25 INFO Contrôle OK : volume : historique_hebdo
+2026-11-30 09:48:25 INFO Contrôle OK : volume : gscpi_mensuel
+2026-11-30 09:48:25 INFO Contrôle OK : volume : taux_change_mensuel
+2026-11-30 09:48:25 INFO Contrôle OK : intégrité : aucune commande sans pièce
+2026-11-30 09:48:25 INFO Contrôle OK : intégrité : aucun historique sans pièce
+2026-11-30 09:48:25 INFO Contrôle OK : cohérence : même total de quantités commandées
+2026-11-30 09:48:25 INFO Contrôle OK : cohérence : même total de pièces en attente
+2026-11-30 09:48:25 INFO Contrôle OK : cohérence : mêmes dates de commande (première date)
+2026-11-30 09:48:25 INFO Contrôle OK : croisement : un seul taux par mois, 36 mois
+2026-11-30 09:48:25 INFO Fin : la base airbus_supplychain est prête
