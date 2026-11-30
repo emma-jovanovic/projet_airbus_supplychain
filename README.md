@@ -46,11 +46,11 @@ Repérer les références qui ont le plus de retard (en incluant les manquants c
 - **Power BI** pour le tableau de bord (à venir)
 - **Git et GitHub** pour garder la trace du projet
 
-## 6. Comment lancer les principaux scripts
+## 5. Comment lancer les principaux scripts
 
 Les scripts se lancent depuis un notebook du dossier `notebooks/`, dans cet ordre :
 
-1. `notebooks/01_collecte.ipynb` : récupère les 3 sources dans `data/raw/`
+1. `notebooks/02_collecte.ipynb` : récupère les 3 sources dans `data/raw/`
 2. `%run ../scripts/pipeline.py` : nettoie, prépare et contrôle les données, puis les range dans `data/processed/`
 3. `%run ../scripts/charger_base.py` : crée la base MySQL `airbus_supplychain` (5 tables) et la remplit
 4. `notebooks/06_api.ipynb` : démarre l'API (voir `api/README.md`)
@@ -59,7 +59,7 @@ Prérequis : MySQL démarré et un fichier `.env` (identifiants MySQL), qui n'es
 
 Les données de commandes et de stock sont synthétiques : mon croisement avec le GSCPI et les taux de change teste ma méthode, il ne prouve rien sur le monde réel.
 
-## 7. L'avancement
+## 6. L'avancement
 
 <!-- Les étapes de ton projet. La première est faite. Tu cocheras les suivantes une fois le module terminé, quand tu appliqueras chaque méthode à ton projet : remplace alors [ ] par [x]. -->
 - [x] Sujet choisi, dossiers créés, dépôt publié
