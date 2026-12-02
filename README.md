@@ -67,7 +67,7 @@ Les données de commandes et de stock sont synthétiques : mon croisement avec l
 - [X] Nettoyage et dataset final
 - [X] Stockage en base
 - [X] API
-- [ ] Requêtes SQL
+- [X] Requêtes SQL
 - [ ] Analyse et tableau de bord
 
 ---
