@@ -51,7 +51,7 @@ Règles de la table : la réception ne peut pas précéder la commande (receipt_
 
 Règles de la table : une seule ligne par site, pièce et semaine (UNIQUE sur site_id, part_id, date). Une semaine est rangée dans le mois de sa date (le lundi).
 
-## Table `gscpi_mensuel` : une ligne par mois (une ligne par mois depuis janvier 1998, 346 lignes)
+## Table `gscpi_mensuel` : une ligne par mois (346 lignes)
 
 | Colonne | Type | Règles | Signification | Source |
 | --- | --- | --- | --- | --- |
@@ -74,11 +74,10 @@ Règle de la table : une seule ligne par mois (clé primaire annee + mois). L'AP
 
 - **Pourquoi plusieurs tables, et pas une seule ?** Les caractéristiques d'une pièce sont rangées une seule fois dans `pieces`, au lieu d'être répétées sur chaque commande. Les commandes et l'historique y renvoient par `part_id`. Le GSCPI et les taux de change sont des tables à part : ils décrivent le contexte et pas une pièce, et sont reliés aux autres tables par annee + mois.
 - **Pourquoi un taux de change mensuel et non journalier ?** Relier une table journalière aux autres par annee + mois rattacherait chaque commande aux 28 à 31 jours du mois : mes 29 666 commandes deviendraient plus de 900 000 lignes. La table mensuelle, avec une seule ligne par mois, rend la jointure sûre.
-- **Quelles colonnes ne sont pas stockées, et pourquoi ?** `shelf_life_days` (274 pièces sur 300 sans valeur) et `is_repairable` ne servent pas mes indicateurs. `planned_maintenance` et `blocked_qty` sont hors sujet. `forecast_qty`, `forecast_type` et `forecast_uplift_pct` concernent la prévision, que ma problématique ne traite pas. Les colonnes `base` et `quote` des taux de change valaient toujours EUR et USD. Le fichier `quality_incidents.csv` n'est pas utilisé : il décrit des défauts de qualité, pas des retards ni des ruptures. Les fichiers bruts de `data/raw/` gardent tout.
+- **Quelles colonnes ne sont pas stockées, et pourquoi ?** `shelf_life_days` (274 pièces sur 300 sans valeur), `is_repairable`, `planned_maintenance` et `blocked_qty` ne servent pas mes indicateurs. `forecast_qty`, `forecast_type` et `forecast_uplift_pct` concernent la prévision, que ma problématique ne traite pas. Les colonnes `base` et `quote` des taux de change valaient toujours EUR et USD. Le fichier `quality_incidents.csv` n'est pas utilisé : il décrit des défauts de qualité, pas des retards ni des ruptures. Les fichiers bruts de `data/raw/` gardent tout.
 - **Pourquoi ces clés primaires ?** `part_id` et `po_id` identifient une pièce et une commande. L'historique n'a pas d'identifiant unique propre : il reçoit un numéro automatique, et une règle d'unicité sur site, pièce et date empêche les doublons. Le GSCPI a une ligne par mois (clé : sa date) et les taux de change aussi (clé : annee + mois).
-- **Pourquoi garder annee et mois ?** On pourrait les recalculer à partir des dates, mais je les garde pour simplifier les jointures avec le GSCPI et les taux de change.
+- **Pourquoi garder annee et mois ?** On pourrait les recalculer à partir des dates à chaque requête, mais je les garde pour simplifier les jointures avec le GSCPI et les taux de change (qui sont mensuel).
 - **Hypothèses vérifiées dans les données :** une commande concerne une seule pièce, et une pièce a un seul fournisseur. Sinon, il faudrait ajouter deux tables intermédiaires (lignes de commande, pièces par fournisseur).
-- **Fournisseur et site :** `supplier_id` et `site_id` restent de simples colonnes, sans tables séparées, par simplicité. À noter : dans toutes mes commandes, `supplier_id` est identique au fournisseur principal de la pièce.
 - **Données personnelles : non.** Le jeu Kaggle est synthétique et les autres sources sont des indicateurs publics agrégés. Aucune fiche RGPD n'est nécessaire.
 - **Limite :** les données de commandes et de stock sont synthétiques. Mon croisement avec le GSCPI et les taux de change sert à tester ma méthode, pas à tirer des conclusions sur le monde réel.
 
