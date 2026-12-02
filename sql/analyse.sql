@@ -226,9 +226,6 @@ GROUP BY niveau_gscpi, p.supplier_risk_class
 ORDER BY niveau_gscpi, p.supplier_risk_class;                                     
 
 -- Question : Les retards suivent-ils l'évolution des taux de change ? --
--- Étape 1 : Explorer la table des taux de change (valeurs extrêmes et volumétrie) --
-
--- Question : Les retards suivent-ils l'évolution des taux de change ? --
 
 SELECT
     COUNT(*) AS nb_mois,                                                  
@@ -237,7 +234,6 @@ SELECT
     ROUND(AVG(taux_eur_usd_moyen), 4) AS taux_moyen                       -- moyenne globale du taux EUR/USD
 FROM taux_change_mensuel;
 
--- Question : Les retards suivent-ils l'évolution des taux de change ? --
 
 SELECT
     CASE
