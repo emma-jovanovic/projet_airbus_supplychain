@@ -10,6 +10,8 @@
 <!-- Une phrase qui dit ce que fait ton projet. Exemple : « Prévoir la production de 6 boulangeries selon la météo pour réduire les invendus. » -->
 Repérer les références qui ont le plus de retard (en incluant les manquants comme retards extrêmes) pour agir en priorité dessus.
 
+0. Installer les bibliothèques : `pip install -r requirements.txt`
+
 ## 1. Le problème
 
 <!-- Reprends ta fiche projet : le contexte en 2 ou 3 phrases, la question centrale, l'utilisateur. -->

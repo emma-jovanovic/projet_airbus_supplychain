@@ -1,0 +1,10 @@
+pandas==3.0.3
+requests==2.34.2
+kagglehub==1.0.3
+xlrd==2.0.2
+sqlalchemy==2.0.51
+pymysql==1.2.4
+cryptography==49.0.0
+python-dotenv==1.2.1
+fastapi==0.165.0
+uvicorn==0.40.0
