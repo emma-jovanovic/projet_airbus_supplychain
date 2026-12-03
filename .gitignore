@@ -10,3 +10,9 @@ Thumbs.db
 # Fichiers techniques créés automatiquement par Jupyter et Python
 .ipynb_checkpoints/
 __pycache__/
+
+# Journaux d'exécution des scripts
+*.log
+
+# Fichiers techniques créés par kagglehub
+data/raw/.complete/
