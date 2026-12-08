@@ -70,7 +70,7 @@ Les données de commandes et de stock sont synthétiques : mon croisement avec l
 - [X] Stockage en base
 - [X] API
 - [X] Requêtes SQL
-- [ ] Analyse et tableau de bord
+- [X] Analyse et tableau de bord
 
 ---
 Emma Jovanovic · Formation Data Analyst & IA · DataSuits
